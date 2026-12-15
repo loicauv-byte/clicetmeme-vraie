@@ -1,4 +1,8 @@
+# Numérique & Vous — www.numeriquevous.fr
+# Note : Cloudflare peut ajouter devant ce fichier un bloc « Managed robots.txt »
+# (blocage des robots d'entraînement IA). Il se règle dans le tableau de bord Cloudflare.
 User-agent: *
 Allow: /
+Disallow: /merci
 
 Sitemap: https://www.numeriquevous.fr/sitemap.xml

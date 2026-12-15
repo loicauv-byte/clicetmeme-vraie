@@ -1,0 +1,84 @@
+<!--meta {"title":"Contact — Parlons de votre projet | Numérique & Vous, Ollioules","ogTitle":"Parlons de votre projet — Numérique & Vous","description":"Présentez votre projet de création de site, de refonte ou de campagne Google Ads : réponse sous 24 h avec une première analyse. Numérique & Vous, Ollioules (Var) — 06 67 06 21 85.","path":"/contact","nav":"contact","crumb":"Contact","priority":0.8,"scripts":["/js/contact.js"]} -->
+<!--@schema {"@context":"https://schema.org","@type":"ContactPage","url":"https://www.numeriquevous.fr/contact","about":{"@id":"https://www.numeriquevous.fr/#organisation"}} -->
+
+<section class="page-hero" style="padding-bottom:var(--s-section)" aria-labelledby="ph-title">
+  <div class="wrap">
+    <ol class="crumbs" aria-label="Fil d'Ariane"><li><a href="/">Accueil</a></li><li aria-current="page">Contact</li></ol>
+    <div class="contact-grid">
+      <div class="contact-aside">
+        <h1 id="ph-title" data-split>Parlons de votre <span class="serif">projet.</span></h1>
+        <p class="lead" style="margin-top:22px" data-reveal>Quelques informations suffisent pour préparer un premier échange utile. Plus votre description est précise, plus la réponse le sera.</p>
+        <ol class="next-steps" data-reveal>
+          <li><span class="n">01</span><b>Vous envoyez votre demande</b><p>Deux minutes, sans engagement.</p></li>
+          <li><span class="n">02</span><b>Réponse sous 24&nbsp;h</b><p>Par téléphone ou par e-mail, selon votre préférence.</p></li>
+          <li><span class="n">03</span><b>Un premier échange</b><p>Pour comprendre votre besoin, puis une proposition claire et chiffrée.</p></li>
+        </ol>
+        <div class="direct" data-reveal>
+          <a href="tel:+33667062185"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>06 67 06 21 85</a>
+          <a href="mailto:numeriquevous@gmail.com"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>numeriquevous@gmail.com</a>
+          <div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Ollioules, Var — rendez-vous possibles dans l'aire toulonnaise, visio partout ailleurs</div>
+        </div>
+      </div>
+
+      <form id="contact-form" class="form-card" action="https://formspree.io/f/mrevwaed" method="POST" novalidate>
+        <input type="hidden" name="_subject" value="Nouveau projet — numeriquevous.fr">
+        <input type="hidden" name="_next" value="https://www.numeriquevous.fr/merci">
+        <div class="hp" aria-hidden="true"><label for="hp-field">Ne pas remplir</label><input type="text" id="hp-field" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+
+        <fieldset>
+          <legend><span class="serif">01</span> Vous</legend>
+          <div class="fields">
+            <div class="field"><label for="f-nom">Nom et prénom</label><input id="f-nom" name="nom" type="text" autocomplete="name" required aria-describedby="e-nom"><span class="err" id="e-nom"></span></div>
+            <div class="field"><label for="f-ent">Entreprise <span class="opt">(facultatif)</span></label><input id="f-ent" name="entreprise" type="text" autocomplete="organization"></div>
+            <div class="field"><label for="f-mail">E-mail</label><input id="f-mail" name="email" type="email" autocomplete="email" required aria-describedby="e-mail"><span class="err" id="e-mail"></span></div>
+            <div class="field"><label for="f-tel">Téléphone <span class="opt">(facultatif)</span></label><input id="f-tel" name="telephone" type="tel" autocomplete="tel" pattern="[0-9+().\s-]{8,}" aria-describedby="e-tel"><span class="err" id="e-tel"></span></div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span class="serif">02</span> Votre projet</legend>
+          <div class="fields">
+            <div class="field full" role="radiogroup" aria-labelledby="l-type">
+              <span class="flabel" id="l-type">Type de projet</span>
+              <div class="choices">
+                <label><input type="radio" name="type_projet" value="Création de site" data-key="creation" required><span>Création de site</span></label>
+                <label><input type="radio" name="type_projet" value="Refonte de site" data-key="refonte"><span>Refonte de site</span></label>
+                <label><input type="radio" name="type_projet" value="Google Ads" data-key="ads"><span>Google Ads</span></label>
+                <label><input type="radio" name="type_projet" value="Site + Google Ads" data-key="combo"><span>Site + Google Ads</span></label>
+                <label><input type="radio" name="type_projet" value="Autre / je ne sais pas encore" data-key="autre"><span>Autre / je ne sais pas encore</span></label>
+              </div>
+              <span class="err" id="e-type"></span>
+            </div>
+            <div class="field full"><label for="f-site">Site internet actuel <span class="opt">(facultatif)</span></label><input id="f-site" name="site_actuel" type="text" inputmode="url" placeholder="www.votre-entreprise.fr"></div>
+            <div class="field"><label for="f-budget">Budget envisagé <span class="opt">(facultatif)</span></label>
+              <select id="f-budget" name="budget">
+                <option value="">Je préfère en discuter</option>
+                <option>Moins de 1 500 €</option>
+                <option>1 500 à 3 000 €</option>
+                <option>3 000 à 6 000 €</option>
+                <option>Plus de 6 000 €</option>
+              </select></div>
+            <div class="field"><label for="f-delai">Calendrier envisagé</label>
+              <select id="f-delai" name="calendrier">
+                <option>Dès que possible</option>
+                <option>Dans les 3 mois</option>
+                <option>Dans 3 à 6 mois</option>
+                <option>Pas de date précise</option>
+              </select></div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span class="serif">03</span> Votre besoin</legend>
+          <div class="field full"><label for="f-msg">Décrivez votre activité et ce que vous attendez</label><textarea id="f-msg" name="message" required minlength="20" placeholder="Ex. : cabinet de kinésithérapie à La Seyne, site actuel daté et peu visible sur mobile. Objectif : présenter les spécialités et faciliter la prise de contact." aria-describedby="e-msg"></textarea><span class="err" id="e-msg"></span></div>
+        </fieldset>
+
+        <div class="form-foot">
+          <p class="small">Vos informations servent uniquement à répondre à votre demande. <a href="/mentions-legales#confidentialite">Politique de confidentialité</a>.</p>
+          <button type="submit" class="btn"><span class="lbl">Envoyer ma demande</span> <span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+        </div>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
