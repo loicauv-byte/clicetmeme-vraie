@@ -1,2 +1,4 @@
 .assetsignore text eol=lf
 .gitignore text eol=lf
+# Maquette exportée : octets exacts (longueurs RSC), jamais de conversion CRLF
+demo-depannage/** -text
